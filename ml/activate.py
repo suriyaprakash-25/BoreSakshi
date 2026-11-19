@@ -11,6 +11,8 @@ from boresakshi_ml.phase7 import attach_prediction_metadata, build_activation_re
 from boresakshi_ml.serving import ServingBundle
 
 
+import utils.transport
+import utils.session
 def _load_nearby(path: str | None) -> list[dict]:
     if not path:
         return []
